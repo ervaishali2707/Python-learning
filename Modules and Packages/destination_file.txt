@@ -1,0 +1,3 @@
+Hello My name is Vaishali Pawa
+And I am your Generative AI Instructor
+we are looking over the functionality of shutil library
