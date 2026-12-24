@@ -1,0 +1,2 @@
+We are exploring about with command in python file Handling
+Hello we are exploring append mode as well
